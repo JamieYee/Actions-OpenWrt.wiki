@@ -10,10 +10,10 @@
 - ./scripts/feeds update -a
 - ./scripts/feeds install -a
 - make menuconfig
-- make -j8 download V=s
 
 ### 开始编译：
-- make -j1 V=s
+- make download -j8
+- make V=s -j1
 
 ### 二次编译:
 - cd openwrt
